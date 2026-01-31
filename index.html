@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oasis Task 1.3 - Premium To-Do App</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="app-container glass-panel">
+        <header class="app-header">
+            <h1>Daily<span>Tasks</span></h1>
+            <p id="current-date">Saturday, 31 Jan 2026</p>
+        </header>
+
+        <section class="input-section">
+            <div class="input-group">
+                <input type="text" id="task-input" placeholder="What needs to be done today?" autocomplete="off">
+                <button id="add-btn" class="btn-primary">
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+            </div>
+        </section>
+
+        <div class="lists-container">
+            <section class="task-list-section">
+                <h2 class="section-title">Pending Tasks <span id="pending-count">0</span></h2>
+                <ul id="pending-list" class="task-list">
+                    <!-- Tasks will be injected here -->
+                </ul>
+                <div id="pending-empty" class="empty-state">
+                    <i class="fa-regular fa-clipboard"></i>
+                    <p>No pending tasks. Time to relax!</p>
+                </div>
+            </section>
+
+            <section class="task-list-section">
+                <h2 class="section-title">Completed Tasks <span id="completed-count">0</span></h2>
+                <ul id="completed-list" class="task-list">
+                    <!-- Completed tasks will be injected here -->
+                </ul>
+                <div id="completed-empty" class="empty-state">
+                    <i class="fa-solid fa-check-double"></i>
+                    <p>No completed tasks yet.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
